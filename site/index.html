@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Festival Catholique – Juin 2026</title>
-    <meta name="description" content="Festival Catholique – Juin 2026. Un rendez-vous spirituel, sobre et lumineux, pour prier, louer et se rassembler.">
+    <title>Stellamaris – Festival Catholique – Juin 2026</title>
+    <meta name="description" content="Stellamaris, festival catholique – Juin 2026. Un rendez-vous sobre, lumineux et spirituel organisé par KARANO EVENT & NIZ ÉVÉNEMENTS.">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://www.votre-domaine.fr/">
@@ -12,14 +12,14 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.votre-domaine.fr/">
-    <meta property="og:title" content="Festival Catholique – Juin 2026">
-    <meta property="og:description" content="Un rendez-vous spirituel, sobre et lumineux, pour prier, louer et se rassembler.">
+    <meta property="og:title" content="Stellamaris – Festival Catholique – Juin 2026">
+    <meta property="og:description" content="Un rendez-vous sobre, lumineux et spirituel organisé par KARANO EVENT & NIZ ÉVÉNEMENTS.">
     <meta property="og:image" content="https://www.votre-domaine.fr/assets/hero-placeholder.svg">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Festival Catholique – Juin 2026">
-    <meta name="twitter:description" content="Un rendez-vous spirituel, sobre et lumineux, pour prier, louer et se rassembler.">
+    <meta name="twitter:title" content="Stellamaris – Festival Catholique – Juin 2026">
+    <meta name="twitter:description" content="Un rendez-vous sobre, lumineux et spirituel organisé par KARANO EVENT & NIZ ÉVÉNEMENTS.">
     <meta name="twitter:image" content="https://www.votre-domaine.fr/assets/hero-placeholder.svg">
 
     <!-- Theme color -->
@@ -34,7 +34,7 @@
 {
   "@context": "https://schema.org",
   "@type": "MusicEvent",
-  "name": "Festival Catholique",
+  "name": "Stellamaris – Festival Catholique",
   "startDate": "2026-06-01",
   "endDate": "2026-06-30",
   "eventStatus": "https://schema.org/EventScheduled",
@@ -52,11 +52,10 @@
   },
   "image": ["https://www.votre-domaine.fr/assets/hero-placeholder.svg"],
   "description": "Un rendez-vous spirituel, sobre et lumineux, pour prier, louer et se rassembler.",
-  "organizer": {
-    "@type": "Organization",
-    "name": "Association organisatrice",
-    "url": "https://www.votre-domaine.fr"
-  }
+  "organizer": [
+    {"@type": "Organization", "name": "KARANO EVENT"},
+    {"@type": "Organization", "name": "NIZ ÉVÉNEMENTS"}
+  ]
 }
     </script>
   </head>
@@ -65,8 +64,8 @@
     <header class="site-header">
       <div class="container header-inner">
         <a class="brand" href="#accueil" aria-label="Retour à l'accueil">
-          <img class="brand-icon" src="assets/favicon.svg" alt="Icône festival" width="28" height="28">
-          <span class="brand-text">Festival Catholique</span>
+          <img class="brand-icon" src="assets/logo-stellamaris.svg" alt="Logo Stellamaris" width="28" height="28">
+          <span class="brand-text">Stellamaris</span>
         </a>
         <nav class="nav" aria-label="Navigation principale">
           <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">☰</button>
@@ -87,7 +86,7 @@
           <!-- L'image de couverture est en background CSS. Remplacez assets/hero-placeholder.svg -->
         </div>
         <div class="container hero-content">
-          <h1 class="hero-title">Festival Catholique – Juin 2026</h1>
+          <h1 class="hero-title">Stellamaris – Festival Catholique – Juin 2026</h1>
           <p class="hero-tagline">Un temps de louange, de prière et de rencontre pour tous.</p>
           <a id="cta-ticket" class="btn btn-accent js-ticket-link" href="#" rel="noopener" target="_blank">Accéder à la billetterie</a>
         </div>
@@ -170,14 +169,29 @@
           </div>
         </div>
       </section>
+
+      <!-- Organisateurs -->
+      <section id="organisateurs" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">Organisé par</h2>
+          <div class="grid organizers-grid">
+            <div class="card logo-tile">
+              <img src="assets/logo-karano-event.svg" alt="Logo KARANO EVENT" class="organizer-logo" width="220" height="80" loading="lazy">
+            </div>
+            <div class="card logo-tile">
+              <img src="assets/logo-niz-evenements.svg" alt="Logo NIZ ÉVÉNEMENTS" class="organizer-logo" width="220" height="80" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
     <!-- Footer -->
     <footer class="site-footer">
       <div class="container footer-inner">
         <div class="footer-brand">
-          <img class="brand-icon" src="assets/favicon.svg" alt="Icône festival" width="24" height="24">
-          <span>Festival Catholique</span>
+          <img class="brand-icon" src="assets/logo-stellamaris.svg" alt="Logo Stellamaris" width="24" height="24">
+          <span>Stellamaris</span>
         </div>
         <nav class="footer-nav" aria-label="Liens utiles">
           <ul>
@@ -192,7 +206,7 @@
         </div>
       </div>
       <div class="container footer-copy">
-        <small>© <span id="year"></span> Festival Catholique. Tous droits réservés.</small>
+        <small>© <span id="year"></span> Stellamaris. Tous droits réservés.</small>
       </div>
     </footer>
   </body>

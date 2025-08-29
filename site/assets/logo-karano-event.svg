@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 100">
+  <rect width="320" height="100" rx="14" fill="#ffffff"/>
+  <g fill="#2b6cb0">
+    <path d="M36 72V28h10v18l16-18h12l-18 20 20 24h-12l-14-17-4 4V72H36z"/>
+    <text x="112" y="64" font-size="28" font-family="Segoe UI, Roboto, Arial" fill="#0f172a">KARANO EVENT</text>
+  </g>
+</svg>
+

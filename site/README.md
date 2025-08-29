@@ -1,9 +1,9 @@
-Festival Catholique – Site vitrine
+Stellamaris – Site vitrine (Festival Catholique)
 
-Site statique prêt pour un déploiement simple sur Hostinger (HTML/CSS/JS). Design épuré, palette claire (blanc, or, bleu pastel), et SEO de base.
+Site statique prêt pour un déploiement simple sur Hostinger (HTML/CSS/JS). Design épuré, palette claire (blanc, or, bleu pastel), et SEO de base. Branding: "Stellamaris" organisé par KARANO EVENT & NIZ ÉVÉNEMENTS.
 
 Arborescence
-- index.html – Page d’accueil (landing, artistes, infos, à propos)
+- index.html – Page d’accueil (landing, artistes, infos, à propos, organisateurs)
 - mentions-legales.html – Mentions légales (placeholders à adapter)
 - contact.html – Contact (emails génériques + réseaux)
 - styles.css – Styles globaux responsives
@@ -19,6 +19,8 @@ Personnalisation rapide
    - hero-placeholder.svg → votre grande image de couverture
    - artist-placeholder.svg → photos artistes (ou remplacez par image-artiste1.jpg, etc.)
    - favicon.svg → icône
+   - logo-stellamaris.svg → logo du festival
+   - logo-karano-event.svg, logo-niz-evenements.svg → logos organisateurs
 
 3) Textes: modifiez directement dans index.html (Artistes, Infos pratiques, À propos), ainsi que dans mentions-legales.html et contact.html.
 
