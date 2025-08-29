@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 100">
+  <rect width="320" height="100" rx="14" fill="#ffffff"/>
+  <g fill="#2b6cb0">
+    <path d="M40 72V28h10l24 28V28h10v44H74L50 44v28H40z"/>
+    <text x="116" y="64" font-size="26" font-family="Segoe UI, Roboto, Arial" fill="#0f172a">NIZ ÉVÉNEMENTS</text>
+  </g>
+</svg>
+
