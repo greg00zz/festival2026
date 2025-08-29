@@ -82,8 +82,11 @@
     <!-- Hero / Landing -->
     <main id="accueil">
       <section class="hero" aria-label="En-tête visuelle">
-        <div class="hero-media" role="img" aria-label="Image d'en-tête du festival">
-          <!-- L'image de couverture est en background CSS. Remplacez assets/hero-placeholder.svg -->
+        <div class="hero-media" role="img" aria-label="Vidéo et image d'en-tête du festival">
+          <video class="hero-video" autoplay muted loop playsinline poster="assets/hero-placeholder.svg" aria-hidden="true">
+            <source src="assets/hero-video.mp4" type="video/mp4">
+            <source src="assets/hero-video.webm" type="video/webm">
+          </video>
         </div>
         <div class="container hero-content">
           <h1 class="hero-title">Stellamaris – Festival Catholique – Juin 2026</h1>

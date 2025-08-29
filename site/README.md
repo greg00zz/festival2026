@@ -9,6 +9,7 @@ Arborescence
 - styles.css – Styles globaux responsives
 - script.js – Interactions (menu mobile, smooth scroll, billetterie)
 - assets/ – Images placeholders (à remplacer)
+  - hero-video.mp4 / hero-video.webm – vidéo de fond (placeholders)
 - robots.txt, sitemap.xml – SEO de base
 
 Personnalisation rapide
@@ -21,6 +22,8 @@ Personnalisation rapide
    - favicon.svg → icône
    - logo-stellamaris.svg → logo du festival
    - logo-karano-event.svg, logo-niz-evenements.svg → logos organisateurs
+
+2bis) Vidéo de fond (facultatif): placez votre vidéo dans assets/ en la nommant hero-video.mp4 (et idéalement hero-video.webm). La balise <video> du hero lira automatiquement la vidéo en sourdine, en boucle, avec poster de fallback.
 
 3) Textes: modifiez directement dans index.html (Artistes, Infos pratiques, À propos), ainsi que dans mentions-legales.html et contact.html.
 

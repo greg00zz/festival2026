@@ -45,5 +45,19 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
+
+  // Respect prefers-reduced-motion: pause la vidéo si l'utilisateur préfère réduire les animations
+  const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const heroVideo = document.querySelector('.hero-video');
+  const handleMotionPref = () => {
+    if (!heroVideo) return;
+    if (mediaQuery.matches) {
+      heroVideo.pause();
+    } else if (heroVideo.paused) {
+      heroVideo.play().catch(() => {});
+    }
+  };
+  mediaQuery.addEventListener ? mediaQuery.addEventListener('change', handleMotionPref) : mediaQuery.addListener(handleMotionPref);
+  handleMotionPref();
 });
 
